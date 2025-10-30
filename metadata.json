@@ -1,0 +1,7 @@
+{
+  "name": "Học và tra cứu từ vựng",
+  "description": "An AI-powered bilingual dictionary for English and Vietnamese that provides meanings, explanations, examples, pronunciation, and illustrative images.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
